@@ -1,3 +1,4 @@
+package projektai;
 public class Studentas {
     String vardas;
     int kursas;
